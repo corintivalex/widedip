@@ -20,18 +20,32 @@ void vector_max() {
     (void)best;
 }
 
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
 extern "C" int quiet_willow();
-extern "C" void lucid_kite();
-extern "C" void mellow_fjord();
-extern "C" void lucid_prism();
-extern "C" void ivory_marble();
+extern "C" void verdant_maple();
+extern "C" void hidden_hollow();
 
 int main() {
     factorial_sum();
     vector_max();
-    lucid_kite();
-    mellow_fjord();
-    lucid_prism();
-    ivory_marble();
+    sum_pair();
+    gcd_triple();
+    verdant_maple();
+    hidden_hollow();
     return quiet_willow();
 }
